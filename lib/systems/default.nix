@@ -182,6 +182,8 @@ let
             null
           else if final.isRedox then
             "relibc"
+          else if final.isFilc then
+            "filc"
           else if final.isMusl then
             "musl"
           else if final.isPicolibc then
