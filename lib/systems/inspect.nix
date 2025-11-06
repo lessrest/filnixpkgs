@@ -438,6 +438,9 @@ rec {
     isPicolibc = {
       abi = abis.picolibc;
     };
+    isFilc = {
+      abi = abis.filc;
+    };
     isUClibc =
       with abis;
       map (a: { abi = a; }) [
