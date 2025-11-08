@@ -5408,12 +5408,12 @@ with pkgs;
       llvmPackages_20.libc
     else if libc == "picolibc" then
       picolibc
-    else if libc == "gnufilc" then
-      gnufilc
+    else if libc == "gnufilc0" then
+      gnufilc0
     else
       throw "Unknown libc ${libc}";
 
-  gnufilc = throw "gnufilc must be provided through overlay";
+  gnufilc0 = throw "gnufilc0 must be provided through overlay";
 
   # An optional threading library to be used by GCC's runtime libraries.
   #
