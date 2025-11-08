@@ -439,7 +439,7 @@ rec {
       abi = abis.picolibc;
     };
     isFilc = {
-      abi = abis.gnufilc;
+      abi = abis.gnufilc0;
     };
     isUClibc =
       with abis;
